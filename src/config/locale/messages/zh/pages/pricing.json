@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "title": "价格",
+    "description": "一次付款永久免广告，无每月扣费。"
+  },
+  "page": {
+    "title": "G+ Games 价格",
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "title": "价格",
+        "description": "一次付款，无每月扣费，永久免广告畅玩 G+ Games。",
+        "groups": [],
+        "items": [
+          {
+            "title": "永久免广告",
+            "description": "一次付款，永久畅玩 G+ Games，无广告打扰。",
+            "features_title": "包含",
+            "features": [
+              "永久免广告访问",
+              "一次付款，无每月扣费",
+              "不自动续费，非订阅"
+            ],
+            "interval": "one-time",
+            "amount": 990,
+            "currency": "USD",
+            "price": "$9.9",
+            "unit": "",
+            "is_featured": true,
+            "tip": "一次付款，无每月扣费。",
+            "button": {
+              "title": "Support",
+              "url": "/pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "adfree-lifetime",
+            "product_name": "G+ Games 永久免广告",
+            "plan_name": "永久免广告",
+            "valid_days": 0
+          }
+        ]
+      }
+    }
+  },
+  "messages": {
+    "current_plan": "当前方案",
+    "processing": "处理中"
+  }
+}

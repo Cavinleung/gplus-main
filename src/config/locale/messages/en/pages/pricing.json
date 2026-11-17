@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "title": "Pricing",
+    "description": "One-time payment for permanent ad-free access. No monthly fees."
+  },
+  "page": {
+    "title": "G+ Games Pricing",
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "title": "Pricing",
+        "description": "One-time payment, no monthly fees. Permanent ad-free on G+ Games.",
+        "groups": [],
+        "items": [
+          {
+            "title": "Permanent Ad-Free",
+            "description": "Pay once. Enjoy G+ Games without ads forever.",
+            "features_title": "Includes",
+            "features": [
+              "Permanent ad-free access",
+              "One-time payment, no monthly fees",
+              "No auto-renewal, no subscription"
+            ],
+            "interval": "one-time",
+            "amount": 990,
+            "currency": "USD",
+            "price": "$9.9",
+            "unit": "",
+            "is_featured": true,
+            "tip": "Pay once. No monthly charges.",
+            "button": {
+              "title": "Support",
+              "url": "/pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "adfree-lifetime",
+            "product_name": "G+ Games Permanent Ad-Free",
+            "plan_name": "Permanent Ad-Free",
+            "valid_days": 0
+          }
+        ]
+      }
+    }
+  },
+  "messages": {
+    "current_plan": "Current Plan",
+    "processing": "Processing"
+  }
+}

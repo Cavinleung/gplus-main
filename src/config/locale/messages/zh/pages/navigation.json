@@ -1,0 +1,40 @@
+{
+  "top": [
+    { "key": "home", "href": "/", "icon": "Home" },
+    { "key": "new", "href": "/category/news", "icon": "Sparkles" },
+    { "key": "popular", "href": "/category/popular", "icon": "Flame" }
+  ],
+  "top_home": "首页",
+  "top_new": "最新",
+  "top_popular": "热门",
+  "categories": [
+    { "key": "action", "href": "/category/action", "icon": "Zap" },
+    { "key": "puzzle", "href": "/category/puzzle", "icon": "Puzzle" },
+    { "key": "racing", "href": "/category/racing", "icon": "Car" },
+    { "key": "sports", "href": "/category/sports", "icon": "Trophy" },
+    { "key": "strategy", "href": "/category/strategy", "icon": "Target" },
+    { "key": "clicker", "href": "/category/clicker", "icon": "MousePointer" },
+    { "key": "music", "href": "/category/music", "icon": "Music" },
+    { "key": "adventure", "href": "/category/adventure", "icon": "Gamepad2" },
+    { "key": "beauty", "href": "/category/beauty", "icon": "Diamond" },
+    { "key": "horror", "href": "/category/horror", "icon": "Skull" }
+  ],
+  "muted_slugs": ["clicker"],
+  "upgrade": {
+    "label": "Upgrade",
+    "href": "/pricing",
+    "icon": "Rocket"
+  },
+  "category_names": {
+    "action": "动作",
+    "puzzle": "益智",
+    "racing": "赛车",
+    "sports": "体育",
+    "strategy": "策略",
+    "clicker": "点击",
+    "music": "音乐",
+    "adventure": "冒险",
+    "beauty": "装扮",
+    "horror": "恐怖"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "top": [
+    { "key": "home", "href": "/", "icon": "Home" },
+    { "key": "new", "href": "/category/news", "icon": "Sparkles" },
+    { "key": "popular", "href": "/category/popular", "icon": "Flame" }
+  ],
+  "top_home": "Home",
+  "top_new": "New",
+  "top_popular": "Popular",
+  "categories": [
+    { "key": "action", "href": "/category/action", "icon": "Zap" },
+    { "key": "puzzle", "href": "/category/puzzle", "icon": "Puzzle" },
+    { "key": "racing", "href": "/category/racing", "icon": "Car" },
+    { "key": "sports", "href": "/category/sports", "icon": "Trophy" },
+    { "key": "strategy", "href": "/category/strategy", "icon": "Target" },
+    { "key": "clicker", "href": "/category/clicker", "icon": "MousePointer" },
+    { "key": "music", "href": "/category/music", "icon": "Music" },
+    { "key": "adventure", "href": "/category/adventure", "icon": "Gamepad2" },
+    { "key": "beauty", "href": "/category/beauty", "icon": "Diamond" },
+    { "key": "horror", "href": "/category/horror", "icon": "Skull" }
+  ],
+  "muted_slugs": [],
+  "upgrade": {
+    "label": "Upgrade",
+    "href": "/pricing",
+    "icon": "Rocket"
+  },
+  "category_names": {
+    "action": "Action",
+    "puzzle": "Puzzle",
+    "racing": "Racing",
+    "sports": "Sports",
+    "strategy": "Strategy",
+    "clicker": "Clicker",
+    "music": "Music",
+    "adventure": "Adventure",
+    "beauty": "Beauty",
+    "horror": "Horror"
+  }
+}
