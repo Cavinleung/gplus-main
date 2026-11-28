@@ -30,7 +30,7 @@ export function SmartIcon({
       // React Icons (Remix Icons)
       iconCache[cacheKey] = lazy(async () => {
         try {
-          const module = await import('react-icons/ri');
+          const module = await import('./smart-icon-ri');
           const IconComponent = module[name as keyof typeof module];
           if (IconComponent) {
             return { default: IconComponent as ComponentType<any> };
@@ -42,7 +42,7 @@ export function SmartIcon({
           }
         } catch (error) {
           console.error(`Failed to load react-icons/ri:`, error);
-          const fallbackModule = await import('react-icons/ri');
+          const fallbackModule = await import('./smart-icon-ri');
           return {
             default: fallbackModule.RiQuestionLine as ComponentType<any>,
           };
