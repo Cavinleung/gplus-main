@@ -1,4 +1,5 @@
 {
+  "upload_source_maps": false,
 "vars": {
   "NEXT_PUBLIC_APP_NAME": "gplus-main",
   "NEXT_PUBLIC_APP_URL": "https://gplus-main.524480194.workers.dev", 
