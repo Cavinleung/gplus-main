@@ -1,6 +1,7 @@
 {
 "vars": {
   "NEXT_PUBLIC_APP_NAME": "gplus-main",
+  "NEXT_PUBLIC_APP_URL": "https://gplus-main.524480194.workers.dev", 
   "DATABASE_PROVIDER": "turso",
   "DB_SINGLETON_ENABLED": "false",
   "DB_MAX_CONNECTIONS": "1",
